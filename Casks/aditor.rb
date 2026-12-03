@@ -1,7 +1,7 @@
 cask "aditor" do
-  version "0.7.3"
+  version "0.8.0"
   # The zip's line from the release's SHA256SUMS.txt.
-  sha256 "7e8f0d79d9861e3c9282f90e00aa3cda7f82e2d4d149151d55a851c407031f51"
+  sha256 "bd5c070f809c1f284710e339aca0676603a3608fb54b958e59c4421acced447a"
 
   # The zip, not the DMG: every release ships the zip, while the DMG is
   # skipped whenever Tauri's DMG packaging fails.
